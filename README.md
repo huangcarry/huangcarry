@@ -33,6 +33,10 @@ Data + AI at **Alibaba Cloud**. I work on **Ray** — large-scale heterogeneous 
 | [**ray-project/ray**](https://github.com/ray-project/ray) | Distributed AI compute engine — core runtime & Ray Data |
 | [**aliyun/alibabacloud-odps-maxframe-client**](https://github.com/aliyun/alibabacloud-odps-maxframe-client) | Distributed pandas & Python compute framework on Alibaba Cloud MaxCompute (ODPS) |
 
+### Contact
+
+Reach me at [**huangjiaruali@gmail.com**](mailto:huangjiaruali@gmail.com) — happy to talk about Ray, distributed runtimes, and data at scale.
+
 ### Activity
 
 <div align="center">
